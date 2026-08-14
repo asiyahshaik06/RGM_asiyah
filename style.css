@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+}
+
+header {
+    background-color: #263238;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+nav {
+    background-color: #455a64;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #80cbc4;
+}
+
+section {
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.welcome {
+    background-color: white;
+    padding: 60px 20px;
+}
+
+.welcome h2 {
+    font-size: 30px;
+}
+
+.welcome p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #455a64;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 230px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.card h3 {
+    color: #455a64;
+}
+
+.project {
+    background-color: white;
+    max-width: 600px;
+    margin: 15px auto;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.project h3 {
+    color: #455a64;
+}
+
+footer {
+    background-color: #263238;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
